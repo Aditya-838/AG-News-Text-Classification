@@ -1,0 +1,13 @@
+torch
+transformers
+datasets
+gensim
+numpy
+pandas
+scikit-learn
+matplotlib
+evaluate
+accelerate
+tqdm
+nltk
+sentencepiece
